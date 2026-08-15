@@ -1,0 +1,8 @@
+# internal working docs — not part of the product
+PLAN.md
+ONEPAGER.md
+submission/
+# build output (rebuilt by deploy.bat)
+deploy/dist/
+node_modules/
+deploy/.wrangler/
